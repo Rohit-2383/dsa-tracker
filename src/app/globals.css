@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background-primary: #0B0F14;
+  --background-secondary: #11161C;
+  --background-elevated: #161B22;
+  --text-primary: #E6EDF3;
+  --text-secondary: #9BA3AF;
+  --text-muted: #6B7280;
+  --accent-primary: #6366F1;
+  --accent-success: #22C55E;
+  --accent-warning: #F59E0B;
+  --accent-danger: #EF4444;
+  --border-subtle: rgba(255,255,255,0.06);
+  --border-strong: rgba(255,255,255,0.12);
+}
+
+@theme inline {
+  --color-bg-primary: var(--background-primary);
+  --color-bg-secondary: var(--background-secondary);
+  --color-bg-elevated: var(--background-elevated);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-success: var(--accent-success);
+  --color-accent-warning: var(--accent-warning);
+  --color-accent-danger: var(--accent-danger);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+}
+
+body {
+  background: var(--background-primary);
+  color: var(--text-primary);
+}
